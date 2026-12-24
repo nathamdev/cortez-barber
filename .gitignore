@@ -1,0 +1,16 @@
+# Configurações locais e possíveis segredos
+.env
+.env.*
+*.pem
+*.key
+
+# Dependências locais, caso sejam adicionadas no futuro
+node_modules/
+
+# Arquivos temporários e configurações pessoais de editores
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
