@@ -10,9 +10,11 @@ Landing page responsiva de uma barbearia fictícia, desenvolvida com **HTML, CSS
 
 ## Demonstração
 
-O endereço da versão publicada deve ser consultado no campo **Website**, na seção **About** deste repositório.
+🌐 **[Acessar o site da Cortez Barber](https://cortezbarber.netlify.app)**
 
-<!-- Depois de ativar o GitHub Pages, este parágrafo pode ser substituído por um link direto para a URL real da demonstração. -->
+Explore a versão publicada e teste a experiência de simulação de agendamento.
+
+> Projeto conceitual de portfólio. Nenhuma mensagem é enviada e nenhum horário é reservado.
 
 ## Sobre o projeto
 
